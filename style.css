@@ -1,0 +1,332 @@
+
+/* =================================
+   1. GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0b14;
+    color: #e5e5e5;
+    line-height: 1.7;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    color: #f472b6;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   2. NAVIGATION
+================================= */
+
+header {
+    background-color: #141421;
+    padding: 20px 8%;
+    border-bottom: 1px solid #302037;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #f472b6;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #f472b6;
+}
+
+
+/* =================================
+   3. HOME SECTION
+================================= */
+
+#home {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(
+        135deg,
+        #0b0b14,
+        #211226
+    );
+}
+
+#home .intro {
+    color: #f472b6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+#home h1 {
+    color: #ffffff;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    color: #f9a8d4;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    color: #c4b5c5;
+    font-size: 18px;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.home-buttons a {
+    display: inline-block;
+    background-color: #db2777;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.home-buttons a:hover {
+    background-color: #be185d;
+}
+
+.home-buttons .secondary-button {
+    background-color: transparent;
+    border: 1px solid #f472b6;
+    color: #f472b6;
+}
+
+.home-buttons .secondary-button:hover {
+    background-color: #f472b6;
+    color: white;
+}
+
+
+/* =================================
+   4. ABOUT SECTION
+================================= */
+
+#about {
+    background-color: #11111d;
+}
+
+#about p {
+    max-width: 750px;
+    color: #c4c4d0;
+    margin-bottom: 15px;
+}
+
+#about h3 {
+    color: #f9a8d4;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-container span {
+    background-color: #181824;
+    color: #f9a8d4;
+    border: 1px solid #f472b6;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* =================================
+   5. PROJECTS SECTION
+================================= */
+
+#projects {
+    background-color: #0b0b14;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(250px, 1fr)
+    );
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background-color: #181824;
+    padding: 25px;
+    border: 1px solid #302037;
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: #f472b6;
+}
+
+.project-card h3 {
+    color: #f472b6;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #c4c4d0;
+    margin-bottom: 18px;
+}
+
+.project-card span {
+    display: inline-block;
+    color: #f9a8d4;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #f472b6;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.project-card a:hover {
+    color: #f9a8d4;
+}
+
+
+/* =================================
+   6. CONTACT SECTION
+================================= */
+
+#contact {
+    background-color: #141421;
+    border-top: 1px solid #302037;
+}
+
+#contact p {
+    color: #c4c4d0;
+}
+
+.contact-links {
+    margin-top: 25px;
+}
+
+.contact-links a {
+    display: inline-block;
+    background-color: #db2777;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.contact-links a:hover {
+    background-color: #be185d;
+}
+
+
+/* =================================
+   7. FOOTER
+================================= */
+
+footer {
+    background-color: #0b0b14;
+    color: #a1a1aa;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #302037;
+}
+
+
+/* =================================
+   8. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home h2 {
+        font-size: 22px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}
